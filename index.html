@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referencias Bibliográficas</title>
+
+    <!-- Precarga de la fuente STIX Two Text desde Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #1a1a1a;
+            --border-color: #cccccc;
+            --doi-color: #2c5f2d;
+            --doi-hover: #1a3f1b;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'STIX Two Text', 'Times New Roman', Georgia, serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 2.5rem 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 850px;
+            width: 100%;
+            background-color: var(--bg-color);
+            padding: 2.5rem 3rem;
+            border: none;
+            border-radius: 0;
+            box-shadow: none;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 1.2rem 0.8rem;
+            }
+            .container {
+                padding: 1.5rem 1.2rem;
+            }
+        }
+
+        header {
+            text-align: left;
+            margin-bottom: 2.2rem;
+            padding-bottom: 0.6rem;
+            border-bottom: 1.5px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            color: #000000;
+            margin: 0;
+        }
+
+        .reference-list {
+            list-style: none;
+            counter-reset: ref-counter;
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+        }
+
+        .reference-item {
+            counter-increment: ref-counter;
+            padding: 0.5rem 0 0.5rem 2.3rem;
+            border: none;
+            background: none;
+            transition: none;
+            position: relative;
+            line-height: 1.7;
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        .reference-item::before {
+            content: counter(ref-counter) ".";
+            position: absolute;
+            left: 0;
+            top: 0.5rem;
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: #000000;
+            background: none;
+            width: auto;
+            height: auto;
+            border-radius: 0;
+            display: inline;
+            line-height: inherit;
+        }
+
+        .reference-text {
+            font-size: 1.05rem;
+            font-weight: 400;
+        }
+
+        .reference-text strong {
+            font-weight: 600;
+        }
+
+        .reference-text em {
+            font-style: italic;
+            color: #2d2d2d;
+        }
+
+        .doi-link {
+            color: var(--doi-color);
+            text-decoration: none;
+            word-break: break-all;
+            border-bottom: 1px solid var(--doi-color);
+            transition: border-color 0.2s ease;
+        }
+
+        .doi-link:hover {
+            border-bottom-color: var(--doi-hover);
+            color: var(--doi-hover);
+        }
+
+        .doi-link:visited {
+            color: #4a6b3a;
+        }
+
+        /* Selección de texto */
+        ::selection {
+            background-color: #d4d4d4;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Referencias Bibliográficas</h1>
+        </header>
+
+        <ol class="reference-list">
+            <!-- 1 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Allen, M. L., Rhoades, J. H., Sparks, M. E., &amp; Grodowitz, M. J. (2018). Differential Gene Expression in Red Imported Fire Ant (<em>Solenopsis invicta</em>) (Hymenoptera: Formicidae) Larval and Pupal Stages. <em>Insects, 9</em>(4), 185.
+                    <a class="doi-link" href="https://doi.org/10.3390/insects9040185" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/insects9040185</a>
+                </span>
+            </li>
+
+            <!-- 2 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Allio, R., Schomaker-Bastos, A., Romiguier, J., Prosdocimi, F., Nabholz, B., &amp; Delsuc, F. (2020). MitoFinder: Efficient automated large‐scale extraction of mitogenomic data in target enrichment phylogenomics. <em>Molecular Ecology Resources, 20</em>(4), 892–905.
+                    <a class="doi-link" href="https://doi.org/10.1111/1755-0998.13160" target="_blank" rel="noopener noreferrer">https://doi.org/10.1111/1755-0998.13160</a>
+                </span>
+            </li>
+
+            <!-- 3 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Alsalloum, S. A., Almulhim, L. Y., Almakhaita, M. A., Alsubiee, A., Almulhim, J. I., Aljaafari, O. A., Alhussain, J., Alsadun, J. S., Alsharif, M., Almulhim, J. A., Alhayim, F. S., Al-Anzi, F. K. S., &amp; Yamani, A. M. A. (2024). Exploring the frontiers of transcriptomics: Methods, applications, and future perspectives. <em>International Journal Of Health Sciences, 8</em>(S1), 1713-1733.
+                    <a class="doi-link" href="https://doi.org/10.53730/ijhs.v8ns1.15376" target="_blank" rel="noopener noreferrer">https://doi.org/10.53730/ijhs.v8ns1.15376</a>
+                </span>
+            </li>
+
+            <!-- 4 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Araújo, F., Barh, D., Silva, A., Guimarães, L., &amp; Ramos, R. (2018). GO FEAT: a rapid web-based functional annotation tool for genomic and transcriptomic data. <em>Scientific Reports, 8</em>.
+                    <a class="doi-link" href="https://doi.org/10.1038/s41598-018-20211-9" target="_blank" rel="noopener noreferrer">https://doi.org/10.1038/s41598-018-20211-9</a>
+                </span>
+            </li>
+
+            <!-- 5 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Fontana, S., Chang, N.-C., Chang, T., Lee, C.-C., Dang, V. D., &amp; Wang, J. (2019). The fire ant social supergene is characterized by extensive gene and transposable element copy number variation. <em>Molecular Ecology, 29</em>, 105–120.
+                    <a class="doi-link" href="https://doi.org/10.1111/mec.15308" target="_blank" rel="noopener noreferrer">https://doi.org/10.1111/mec.15308</a>
+                </span>
+            </li>
+
+            <!-- 6 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Huang, N., &amp; Li, H. (2023). Compleasm: a faster and more accurate reimplementation of BUSCO. <em>Bioinformatics, 39</em>.
+                    <a class="doi-link" href="https://doi.org/10.1093/bioinformatics/btad595" target="_blank" rel="noopener noreferrer">https://doi.org/10.1093/bioinformatics/btad595</a>
+                </span>
+            </li>
+
+            <!-- 7 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Lee, C.-C., &amp; Wang, J. (2018). Rapid Expansion of a Highly Germline-Expressed Mariner Element Acquired by Horizontal Transfer in the Fire Ant Genome. <em>Genome Biology and Evolution, 10</em>, 3262–3278.
+                    <a class="doi-link" href="https://doi.org/10.1093/gbe/evy220" target="_blank" rel="noopener noreferrer">https://doi.org/10.1093/gbe/evy220</a>
+                </span>
+            </li>
+
+            <!-- 8 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Liu, F., Xu, F., Zhang, Y., Qian, Y., Zhang, G., Shi, L., &amp; Peng, L. (2023). Comparative Analyses of Reproductive Caste Types Reveal Vitellogenin Genes Involved in Queen Fertility in <em>Solenopsis invicta</em>. <em>International Journal of Molecular Sciences, 24</em>.
+                    <a class="doi-link" href="https://doi.org/10.3390/ijms242417130" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/ijms242417130</a>
+                </span>
+            </li>
+
+            <!-- 9 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Lowe, R., Shirley, N., Bleackley, M., Dolan, S., &amp; Shafee, T. (2017). Transcriptomics technologies. <em>PLoS Computational Biology</em>.
+                    <a class="doi-link" href="https://doi.org/10.1371/journal.pcbi.1005457" target="_blank" rel="noopener noreferrer">https://doi.org/10.1371/journal.pcbi.1005457</a>
+                </span>
+            </li>
+
+            <!-- 10 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Scieuzo, C., Salvia, R., Franco, A., Pezzi, M., Cozzolino, F., Chicca, M., Scapoli, C., Vogel, H., Monti, M., Ferracini, C., Pucci, P., Alma, A., &amp; Falabella, P. (2021). An integrated transcriptomic and proteomic approach to identify the main <em>Torymus sinensis</em> venom components. <em>Scientific Reports, 11</em>.
+                    <a class="doi-link" href="https://doi.org/10.1038/s41598-021-84385-5" target="_blank" rel="noopener noreferrer">https://doi.org/10.1038/s41598-021-84385-5</a>
+                </span>
+            </li>
+
+            <!-- 11 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Silva, M. F., Mota, C. M., Miranda, V. D. S., De Oliveira Cunha, A. B., Silva, M. C., Naves, K., De Oliveira, F. C., Silva, D., Mineo, T., &amp; Santiago, F. (2015). Biological and Enzymatic Characterization of Proteases from Crude Venom of the Ant <em>Odontomachus bauri</em>. <em>Toxins, 7</em>, 5114–5128.
+                    <a class="doi-link" href="https://doi.org/10.3390/toxins7124869" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/toxins7124869</a>
+                </span>
+            </li>
+
+            <!-- 12 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Teng, Z., Xiong, S., Xu, G., Gan, S., Chen, X., Stanley, D., Yan, Z., Yè, G., &amp; Fang, Q. (2017). Protein Discovery: Combined Transcriptomic and Proteomic Analyses of Venom from the Endoparasitoid <em>Cotesia chilonis</em> (Hymenoptera: Braconidae). <em>Toxins, 9</em>.
+                    <a class="doi-link" href="https://doi.org/10.3390/toxins9040135" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/toxins9040135</a>
+                </span>
+            </li>
+
+            <!-- 13 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Wang, Z., Gerstein, M., &amp; Snyder, M. (2009). RNA-Seq: a revolutionary tool for transcriptomics. <em>Nature Reviews Genetics</em>.
+                    <a class="doi-link" href="https://doi.org/10.1038/nrg2484" target="_blank" rel="noopener noreferrer">https://doi.org/10.1038/nrg2484</a>
+                </span>
+            </li>
+
+            <!-- 14 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Wurm, Y., Wang, J., Riba-Grognuz, O., Corona, M., Nygaard, S., Hunt, B., Ingram, K., Falquet, L., Nipitwattanaphon, M., Gotzek, D., Dijkstra, M. B., Oettler, J., Comtesse, F., Shih, C., Wu, W.-J., Yang, C., Thomas, J., Beaudoing, E., Pradervand, S., … Keller, L. (2011). The genome of the fire ant <em>Solenopsis invicta</em>. <em>Proceedings of the National Academy of Sciences, 108</em>, 5679–5684.
+                    <a class="doi-link" href="https://doi.org/10.1073/pnas.1009690108" target="_blank" rel="noopener noreferrer">https://doi.org/10.1073/pnas.1009690108</a>
+                </span>
+            </li>
+
+            <!-- 15 -->
+            <li class="reference-item">
+                <span class="reference-text">
+                    Ye, Z., Wu, Y.-G., Muhammad, Z. U. H., Yan, W., Yu, J., Zhang, J., Yao, G., &amp; Hu, X.-W. (2020). Complementary transcriptome and proteome profiling in the mature seeds of <em>Camellia oleifera</em> from Hainan Island. <em>PLoS ONE, 15</em>.
+                    <a class="doi-link" href="https://doi.org/10.1371/journal.pone.0226888" target="_blank" rel="noopener noreferrer">https://doi.org/10.1371/journal.pone.0226888</a>
+                </span>
+            </li>
+        </ol>
+        <!-- Se ha eliminado el pie de página -->
+    </div>
+
+</body>
+</html>
